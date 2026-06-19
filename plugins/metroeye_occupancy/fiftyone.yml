@@ -1,0 +1,9 @@
+name: "@metroeye/occupancy"
+type: plugin
+author: MetroEye
+version: 0.1.0
+description: Occupancy analysis operator for Metrolinea station samples.
+fiftyone:
+  version: ">=0.22"
+operators:
+  - analyze_occupancy
